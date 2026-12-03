@@ -1,7 +1,7 @@
 # Hi, I'm Khattab Salim
 
 **Data / Business Analyst — Dubai, UAE**
-SQL · Python (Pandas) · Power BI (DAX) · Tableau · Advanced Excel
+SQL · Python (Pandas) · Power BI (DAX) · Advanced Excel
 
 I turn operational and commercial data into decisions: 300+ Power BI/Excel dashboards, Python reporting automation that cut data-retrieval time by up to 93%, and customer analytics including a churn-prediction model with ROC-AUC 0.82.
 
